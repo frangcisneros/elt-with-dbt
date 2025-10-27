@@ -1,0 +1,16 @@
+version: 2
+
+models:
+  - name: olist_raw
+    database: elt-with-dbt-476220
+    schema: olist_raw
+    tables:
+      - name: customers
+      - name: geolocation
+      - name: orders
+      - name: order_items
+      - name: order_reviews
+      - name: order_payments
+      - name: products
+      - name: product_category_name_translation
+      - name: sellers
