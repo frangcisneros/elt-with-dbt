@@ -16,8 +16,8 @@ select
     oi.seller_id,
 
     -- Timestamps
-    o.purchase_timestamp,
-    o.delivered_timestamp,
+    o.order_purchase_timestamp,
+    o.order_delivered_customer_date,
 
     -- Métricas de Items
     oi.price,

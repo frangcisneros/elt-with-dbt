@@ -1,0 +1,22 @@
+version: 2
+
+sources:
+  - name: olist_raw # <--- Este es el nombre que usas en {{ source() }}
+
+    # ¡IMPORTANTE! Reemplaza 'tu-project-id' y 'olist_raw'
+    # con los valores que usaste en tu script load_to_bq.py
+
+    database: elt-with-dbt-476220
+    schema: olist_raw # Este es tu "Conjunto de datos" (dataset) en BigQuery
+
+    tables:
+      # Lista aquí TODAS las tablas crudas que vas a usar
+      - name: customers
+      - name: geolocation
+      - name: order_items
+      - name: order_payments
+      - name: order_reviews
+      - name: orders
+      - name: products
+      - name: sellers
+      - name: product_category_name_translation
